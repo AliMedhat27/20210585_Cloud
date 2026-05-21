@@ -1,0 +1,34 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: 0;
+    border-radius: 0.85rem;
+}
+
+.status-pill {
+    border-radius: 999px;
+    padding: 0.2rem 0.55rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-pill.in-stock {
+    color: #0f5132;
+    background: #d1e7dd;
+}
+
+.status-pill.low-stock {
+    color: #664d03;
+    background: #fff3cd;
+}
+
+.status-pill.out-of-stock {
+    color: #842029;
+    background: #f8d7da;
+}
+
+#ordersList .list-group-item {
+    font-size: 0.9rem;
+}
